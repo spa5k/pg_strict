@@ -8,11 +8,8 @@ type JumbleStatePtr = *const pg_sys::JumbleState;
 #[cfg(not(feature = "pg19"))]
 type JumbleStatePtr = *mut pg_sys::JumbleState;
 
-type PostParseAnalyzeHook = unsafe extern "C-unwind" fn(
-    *mut pg_sys::ParseState,
-    *mut pg_sys::Query,
-    JumbleStatePtr,
-);
+type PostParseAnalyzeHook =
+    unsafe extern "C-unwind" fn(*mut pg_sys::ParseState, *mut pg_sys::Query, JumbleStatePtr);
 
 static mut PREV_POST_PARSE_ANALYZE_HOOK: Option<PostParseAnalyzeHook> = None;
 

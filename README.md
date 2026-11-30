@@ -15,7 +15,7 @@ If you want the full story (what worked, what failed, and why the final approach
 ## Status
 
 - Version: see the [latest release](https://github.com/spa5k/pg_strict/releases/latest)
-- PostgreSQL: 13, 14, 15, 16, 17, 18
+- PostgreSQL: 15, 16, 17, 18, 19
 - Enforcement stage: parse/analyze time
 
 ## What It Checks
